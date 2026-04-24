@@ -1,0 +1,817 @@
+state,year,age_group,behavioral_treatment_pct,sample_n
+Alabama,2016,0-9,34.4,62
+Alabama,2016,10-17,28.0,62
+Alabama,2017,0-9,45.7,70
+Alabama,2017,10-17,43.6,68
+Alabama,2018,0-9,47.7,48
+Alabama,2018,10-17,41.9,63
+Alabama,2019,0-9,50.5,71
+Alabama,2019,10-17,41.5,80
+Alabama,2020,0-9,50.1,79
+Alabama,2020,10-17,47.7,74
+Alabama,2021,0-9,53.6,28
+Alabama,2021,10-17,47.9,64
+Alabama,2022,0-9,57.5,44
+Alabama,2022,10-17,45.2,74
+Alabama,2023,0-9,52.6,58
+Alabama,2023,10-17,42.8,67
+Alaska,2016,0-9,62.2,47
+Alaska,2016,10-17,56.3,58
+Alaska,2017,0-9,63.8,66
+Alaska,2017,10-17,49.8,22
+Alaska,2018,0-9,64.2,46
+Alaska,2018,10-17,49.8,60
+Alaska,2019,0-9,64.1,18
+Alaska,2019,10-17,57.2,80
+Alaska,2020,0-9,64.0,47
+Alaska,2020,10-17,51.0,56
+Alaska,2021,0-9,63.0,20
+Alaska,2021,10-17,56.9,55
+Alaska,2022,0-9,64.2,67
+Alaska,2022,10-17,58.6,40
+Alaska,2023,0-9,61.7,50
+Alaska,2023,10-17,53.1,64
+Arizona,2016,0-9,32.1,45
+Arizona,2016,10-17,28.3,72
+Arizona,2017,0-9,39.9,25
+Arizona,2017,10-17,30.6,41
+Arizona,2018,0-9,41.7,63
+Arizona,2018,10-17,26.3,20
+Arizona,2019,0-9,35.6,26
+Arizona,2019,10-17,31.7,53
+Arizona,2020,0-9,40.0,67
+Arizona,2020,10-17,31.6,20
+Arizona,2021,0-9,38.2,42
+Arizona,2021,10-17,30.2,42
+Arizona,2022,0-9,39.3,19
+Arizona,2022,10-17,28.0,27
+Arizona,2023,0-9,40.6,37
+Arizona,2023,10-17,34.7,37
+Arkansas,2016,0-9,37.8,31
+Arkansas,2016,10-17,33.2,58
+Arkansas,2017,0-9,41.8,29
+Arkansas,2017,10-17,34.9,83
+Arkansas,2018,0-9,41.9,69
+Arkansas,2018,10-17,32.0,25
+Arkansas,2019,0-9,38.6,50
+Arkansas,2019,10-17,34.4,45
+Arkansas,2020,0-9,36.6,51
+Arkansas,2020,10-17,28.9,63
+Arkansas,2021,0-9,42.9,32
+Arkansas,2021,10-17,32.1,42
+Arkansas,2022,0-9,42.8,46
+Arkansas,2022,10-17,35.9,47
+Arkansas,2023,0-9,45.1,29
+Arkansas,2023,10-17,35.3,27
+California,2016,0-9,55.7,82
+California,2016,10-17,47.7,44
+California,2017,0-9,63.4,19
+California,2017,10-17,55.4,31
+California,2018,0-9,58.9,79
+California,2018,10-17,55.2,65
+California,2019,0-9,58.1,59
+California,2019,10-17,49.5,70
+California,2020,0-9,61.0,37
+California,2020,10-17,56.2,42
+California,2021,0-9,62.5,76
+California,2021,10-17,57.4,52
+California,2022,0-9,63.2,82
+California,2022,10-17,56.8,26
+California,2023,0-9,67.7,78
+California,2023,10-17,60.8,38
+Colorado,2016,0-9,45.5,28
+Colorado,2016,10-17,31.4,67
+Colorado,2017,0-9,59.6,50
+Colorado,2017,10-17,51.2,24
+Colorado,2018,0-9,64.3,32
+Colorado,2018,10-17,50.8,37
+Colorado,2019,0-9,57.6,54
+Colorado,2019,10-17,53.2,33
+Colorado,2020,0-9,66.6,69
+Colorado,2020,10-17,52.9,47
+Colorado,2021,0-9,65.3,85
+Colorado,2021,10-17,55.1,82
+Colorado,2022,0-9,63.9,73
+Colorado,2022,10-17,59.5,74
+Colorado,2023,0-9,67.8,40
+Colorado,2023,10-17,54.8,48
+Connecticut,2016,0-9,65.7,21
+Connecticut,2016,10-17,53.5,51
+Connecticut,2017,0-9,59.9,23
+Connecticut,2017,10-17,52.8,80
+Connecticut,2018,0-9,65.7,23
+Connecticut,2018,10-17,55.2,44
+Connecticut,2019,0-9,66.0,74
+Connecticut,2019,10-17,56.7,73
+Connecticut,2020,0-9,64.8,22
+Connecticut,2020,10-17,55.0,60
+Connecticut,2021,0-9,61.2,45
+Connecticut,2021,10-17,58.9,85
+Connecticut,2022,0-9,62.2,64
+Connecticut,2022,10-17,62.8,29
+Connecticut,2023,0-9,71.4,81
+Connecticut,2023,10-17,56.6,24
+Delaware,2016,0-9,51.3,40
+Delaware,2016,10-17,40.8,31
+Delaware,2017,0-9,50.8,41
+Delaware,2017,10-17,39.7,43
+Delaware,2018,0-9,51.0,53
+Delaware,2018,10-17,48.8,46
+Delaware,2019,0-9,49.3,77
+Delaware,2019,10-17,46.2,70
+Delaware,2020,0-9,57.1,68
+Delaware,2020,10-17,45.1,55
+Delaware,2021,0-9,57.3,84
+Delaware,2021,10-17,50.2,57
+Delaware,2022,0-9,57.1,26
+Delaware,2022,10-17,51.7,29
+Delaware,2023,0-9,53.6,82
+Delaware,2023,10-17,51.8,79
+District of Columbia,2016,0-9,69.8,73
+District of Columbia,2016,10-17,55.3,55
+District of Columbia,2017,0-9,69.5,56
+District of Columbia,2017,10-17,54.6,75
+District of Columbia,2018,0-9,64.3,42
+District of Columbia,2018,10-17,57.8,52
+District of Columbia,2019,0-9,65.8,51
+District of Columbia,2019,10-17,59.6,68
+District of Columbia,2020,0-9,70.2,55
+District of Columbia,2020,10-17,61.1,58
+District of Columbia,2021,0-9,70.9,46
+District of Columbia,2021,10-17,58.3,79
+District of Columbia,2022,0-9,67.6,53
+District of Columbia,2022,10-17,59.6,25
+District of Columbia,2023,0-9,69.5,51
+District of Columbia,2023,10-17,67.1,83
+Florida,2016,0-9,36.1,40
+Florida,2016,10-17,35.2,40
+Florida,2017,0-9,43.9,32
+Florida,2017,10-17,32.7,75
+Florida,2018,0-9,42.3,41
+Florida,2018,10-17,35.1,62
+Florida,2019,0-9,42.8,30
+Florida,2019,10-17,29.9,64
+Florida,2020,0-9,42.4,30
+Florida,2020,10-17,34.5,62
+Florida,2021,0-9,42.0,51
+Florida,2021,10-17,31.4,68
+Florida,2022,0-9,41.9,73
+Florida,2022,10-17,36.9,35
+Florida,2023,0-9,40.3,54
+Florida,2023,10-17,32.9,78
+Georgia,2016,0-9,44.5,51
+Georgia,2016,10-17,37.0,23
+Georgia,2017,0-9,42.7,84
+Georgia,2017,10-17,39.1,66
+Georgia,2018,0-9,50.3,65
+Georgia,2018,10-17,43.5,83
+Georgia,2019,0-9,49.0,49
+Georgia,2019,10-17,40.1,82
+Georgia,2020,0-9,47.0,69
+Georgia,2020,10-17,38.9,45
+Georgia,2021,0-9,48.6,33
+Georgia,2021,10-17,40.2,33
+Georgia,2022,0-9,51.4,59
+Georgia,2022,10-17,46.2,66
+Georgia,2023,0-9,50.3,39
+Georgia,2023,10-17,41.1,69
+Hawaii,2016,0-9,40.7,54
+Hawaii,2016,10-17,39.3,24
+Hawaii,2017,0-9,44.4,66
+Hawaii,2017,10-17,40.6,23
+Hawaii,2018,0-9,48.2,82
+Hawaii,2018,10-17,33.2,53
+Hawaii,2019,0-9,48.8,72
+Hawaii,2019,10-17,37.4,84
+Hawaii,2020,0-9,48.6,40
+Hawaii,2020,10-17,42.4,55
+Hawaii,2021,0-9,46.2,61
+Hawaii,2021,10-17,36.8,67
+Hawaii,2022,0-9,45.3,64
+Hawaii,2022,10-17,42.0,40
+Hawaii,2023,0-9,47.4,22
+Hawaii,2023,10-17,42.5,54
+Idaho,2016,0-9,31.8,34
+Idaho,2016,10-17,21.5,72
+Idaho,2017,0-9,34.8,55
+Idaho,2017,10-17,29.3,28
+Idaho,2018,0-9,38.2,43
+Idaho,2018,10-17,24.3,51
+Idaho,2019,0-9,65.0,68
+Idaho,2019,10-17,54.7,77
+Idaho,2020,0-9,64.4,27
+Idaho,2020,10-17,53.2,68
+Idaho,2021,0-9,67.3,54
+Idaho,2021,10-17,58.1,48
+Idaho,2022,0-9,61.1,25
+Idaho,2022,10-17,52.9,52
+Idaho,2023,0-9,64.8,29
+Idaho,2023,10-17,61.0,33
+Illinois,2016,0-9,57.6,69
+Illinois,2016,10-17,44.2,42
+Illinois,2017,0-9,57.1,75
+Illinois,2017,10-17,41.7,69
+Illinois,2018,0-9,58.4,66
+Illinois,2018,10-17,49.4,69
+Illinois,2019,0-9,54.7,49
+Illinois,2019,10-17,50.3,30
+Illinois,2020,0-9,54.5,27
+Illinois,2020,10-17,50.1,54
+Illinois,2021,0-9,60.1,34
+Illinois,2021,10-17,51.8,42
+Illinois,2022,0-9,59.8,78
+Illinois,2022,10-17,45.9,22
+Illinois,2023,0-9,55.2,35
+Illinois,2023,10-17,54.2,46
+Indiana,2016,0-9,66.6,79
+Indiana,2016,10-17,60.0,65
+Indiana,2017,0-9,66.9,50
+Indiana,2017,10-17,53.9,35
+Indiana,2018,0-9,69.0,53
+Indiana,2018,10-17,58.1,34
+Indiana,2019,0-9,65.3,74
+Indiana,2019,10-17,55.5,46
+Indiana,2020,0-9,71.1,44
+Indiana,2020,10-17,61.9,63
+Indiana,2021,0-9,70.5,59
+Indiana,2021,10-17,57.1,35
+Indiana,2022,0-9,71.4,76
+Indiana,2022,10-17,57.1,26
+Indiana,2023,0-9,72.6,73
+Indiana,2023,10-17,58.0,66
+Iowa,2016,0-9,41.7,39
+Iowa,2016,10-17,33.3,53
+Iowa,2017,0-9,36.7,56
+Iowa,2017,10-17,34.5,40
+Iowa,2018,0-9,47.9,68
+Iowa,2018,10-17,47.5,84
+Iowa,2019,0-9,53.2,73
+Iowa,2019,10-17,44.3,77
+Iowa,2020,0-9,55.3,44
+Iowa,2020,10-17,47.1,35
+Iowa,2021,0-9,49.4,77
+Iowa,2021,10-17,41.8,55
+Iowa,2022,0-9,58.5,64
+Iowa,2022,10-17,48.3,57
+Iowa,2023,0-9,57.2,42
+Iowa,2023,10-17,49.1,28
+Kansas,2016,0-9,40.3,59
+Kansas,2016,10-17,34.3,28
+Kansas,2017,0-9,41.8,55
+Kansas,2017,10-17,28.7,85
+Kansas,2018,0-9,38.6,40
+Kansas,2018,10-17,33.2,19
+Kansas,2019,0-9,45.3,59
+Kansas,2019,10-17,28.7,68
+Kansas,2020,0-9,37.3,24
+Kansas,2020,10-17,30.7,83
+Kansas,2021,0-9,41.0,29
+Kansas,2021,10-17,32.0,24
+Kansas,2022,0-9,45.2,21
+Kansas,2022,10-17,32.9,69
+Kansas,2023,0-9,41.1,74
+Kansas,2023,10-17,36.0,42
+Kentucky,2016,0-9,43.2,61
+Kentucky,2016,10-17,40.4,20
+Kentucky,2017,0-9,45.3,41
+Kentucky,2017,10-17,35.9,26
+Kentucky,2018,0-9,46.0,73
+Kentucky,2018,10-17,39.4,78
+Kentucky,2019,0-9,65.0,46
+Kentucky,2019,10-17,62.3,33
+Kentucky,2020,0-9,63.4,72
+Kentucky,2020,10-17,62.1,48
+Kentucky,2021,0-9,66.3,46
+Kentucky,2021,10-17,58.7,83
+Kentucky,2022,0-9,69.0,53
+Kentucky,2022,10-17,60.4,68
+Kentucky,2023,0-9,68.1,29
+Kentucky,2023,10-17,59.6,55
+Louisiana,2016,0-9,48.9,48
+Louisiana,2016,10-17,47.2,43
+Louisiana,2017,0-9,53.3,29
+Louisiana,2017,10-17,48.3,35
+Louisiana,2018,0-9,48.5,46
+Louisiana,2018,10-17,41.2,18
+Louisiana,2019,0-9,53.1,22
+Louisiana,2019,10-17,46.2,85
+Louisiana,2020,0-9,51.8,59
+Louisiana,2020,10-17,46.4,46
+Louisiana,2021,0-9,50.7,31
+Louisiana,2021,10-17,47.9,52
+Louisiana,2022,0-9,54.2,81
+Louisiana,2022,10-17,47.7,53
+Louisiana,2023,0-9,52.4,82
+Louisiana,2023,10-17,49.0,32
+Maine,2016,0-9,37.7,31
+Maine,2016,10-17,26.2,66
+Maine,2017,0-9,40.0,84
+Maine,2017,10-17,24.8,51
+Maine,2018,0-9,36.8,47
+Maine,2018,10-17,29.3,38
+Maine,2019,0-9,34.3,73
+Maine,2019,10-17,27.4,45
+Maine,2020,0-9,35.3,67
+Maine,2020,10-17,32.9,43
+Maine,2021,0-9,37.7,72
+Maine,2021,10-17,29.0,73
+Maine,2022,0-9,34.9,47
+Maine,2022,10-17,34.9,27
+Maine,2023,0-9,43.4,64
+Maine,2023,10-17,28.4,75
+Maryland,2016,0-9,57.3,60
+Maryland,2016,10-17,50.5,55
+Maryland,2017,0-9,55.9,39
+Maryland,2017,10-17,54.7,80
+Maryland,2018,0-9,60.0,33
+Maryland,2018,10-17,53.6,47
+Maryland,2019,0-9,63.7,34
+Maryland,2019,10-17,53.8,22
+Maryland,2020,0-9,59.0,20
+Maryland,2020,10-17,52.9,49
+Maryland,2021,0-9,60.5,79
+Maryland,2021,10-17,49.5,54
+Maryland,2022,0-9,58.6,59
+Maryland,2022,10-17,56.8,76
+Maryland,2023,0-9,62.9,24
+Maryland,2023,10-17,56.0,19
+Massachusetts,2016,0-9,70.7,61
+Massachusetts,2016,10-17,56.4,82
+Massachusetts,2017,0-9,67.0,75
+Massachusetts,2017,10-17,60.6,38
+Massachusetts,2018,0-9,71.7,39
+Massachusetts,2018,10-17,58.0,80
+Massachusetts,2019,0-9,71.2,44
+Massachusetts,2019,10-17,62.1,82
+Massachusetts,2020,0-9,74.7,40
+Massachusetts,2020,10-17,59.7,40
+Massachusetts,2021,0-9,75.4,67
+Massachusetts,2021,10-17,60.4,43
+Massachusetts,2022,0-9,69.3,38
+Massachusetts,2022,10-17,67.3,31
+Massachusetts,2023,0-9,74.1,31
+Massachusetts,2023,10-17,63.0,36
+Michigan,2016,0-9,51.0,76
+Michigan,2016,10-17,41.8,72
+Michigan,2017,0-9,52.2,65
+Michigan,2017,10-17,48.2,79
+Michigan,2018,0-9,55.0,33
+Michigan,2018,10-17,50.3,79
+Michigan,2019,0-9,55.3,38
+Michigan,2019,10-17,49.9,19
+Michigan,2020,0-9,56.3,65
+Michigan,2020,10-17,52.1,53
+Michigan,2021,0-9,59.8,55
+Michigan,2021,10-17,44.7,55
+Michigan,2022,0-9,60.8,24
+Michigan,2022,10-17,47.4,49
+Michigan,2023,0-9,59.2,80
+Michigan,2023,10-17,49.3,32
+Minnesota,2016,0-9,46.7,55
+Minnesota,2016,10-17,41.1,58
+Minnesota,2017,0-9,48.4,61
+Minnesota,2017,10-17,41.9,25
+Minnesota,2018,0-9,45.6,65
+Minnesota,2018,10-17,39.1,41
+Minnesota,2019,0-9,43.7,32
+Minnesota,2019,10-17,38.5,21
+Minnesota,2020,0-9,51.5,52
+Minnesota,2020,10-17,38.5,34
+Minnesota,2021,0-9,48.0,66
+Minnesota,2021,10-17,43.4,41
+Minnesota,2022,0-9,47.3,53
+Minnesota,2022,10-17,38.0,20
+Minnesota,2023,0-9,50.0,71
+Minnesota,2023,10-17,38.4,69
+Mississippi,2016,0-9,54.5,35
+Mississippi,2016,10-17,44.2,81
+Mississippi,2017,0-9,51.0,51
+Mississippi,2017,10-17,42.9,50
+Mississippi,2018,0-9,57.6,19
+Mississippi,2018,10-17,48.2,32
+Mississippi,2019,0-9,59.4,59
+Mississippi,2019,10-17,49.3,30
+Mississippi,2020,0-9,53.3,70
+Mississippi,2020,10-17,52.6,74
+Mississippi,2021,0-9,59.9,40
+Mississippi,2021,10-17,45.3,80
+Mississippi,2022,0-9,58.6,27
+Mississippi,2022,10-17,54.3,37
+Mississippi,2023,0-9,55.3,45
+Mississippi,2023,10-17,50.4,52
+Missouri,2016,0-9,53.8,43
+Missouri,2016,10-17,50.8,35
+Missouri,2017,0-9,57.5,29
+Missouri,2017,10-17,45.7,79
+Missouri,2018,0-9,58.0,47
+Missouri,2018,10-17,51.2,45
+Missouri,2019,0-9,54.8,55
+Missouri,2019,10-17,50.0,74
+Missouri,2020,0-9,60.3,73
+Missouri,2020,10-17,55.9,19
+Missouri,2021,0-9,60.9,46
+Missouri,2021,10-17,48.0,73
+Missouri,2022,0-9,56.9,81
+Missouri,2022,10-17,56.1,37
+Missouri,2023,0-9,66.1,59
+Missouri,2023,10-17,56.1,62
+Montana,2016,0-9,54.8,29
+Montana,2016,10-17,45.7,33
+Montana,2017,0-9,49.0,30
+Montana,2017,10-17,47.8,53
+Montana,2018,0-9,52.8,69
+Montana,2018,10-17,43.0,57
+Montana,2019,0-9,51.4,72
+Montana,2019,10-17,41.4,60
+Montana,2020,0-9,51.1,21
+Montana,2020,10-17,48.0,56
+Montana,2021,0-9,49.9,72
+Montana,2021,10-17,46.8,73
+Montana,2022,0-9,55.0,80
+Montana,2022,10-17,46.7,38
+Montana,2023,0-9,54.2,68
+Montana,2023,10-17,44.7,69
+Nebraska,2016,0-9,55.2,83
+Nebraska,2016,10-17,46.1,85
+Nebraska,2017,0-9,51.3,47
+Nebraska,2017,10-17,48.0,53
+Nebraska,2018,0-9,54.3,68
+Nebraska,2018,10-17,47.3,62
+Nebraska,2019,0-9,52.9,21
+Nebraska,2019,10-17,44.0,72
+Nebraska,2020,0-9,57.4,64
+Nebraska,2020,10-17,47.1,74
+Nebraska,2021,0-9,52.7,78
+Nebraska,2021,10-17,44.7,81
+Nebraska,2022,0-9,52.8,72
+Nebraska,2022,10-17,51.0,68
+Nebraska,2023,0-9,55.3,81
+Nebraska,2023,10-17,50.5,82
+Nevada,2016,0-9,46.3,46
+Nevada,2016,10-17,39.7,43
+Nevada,2017,0-9,51.6,22
+Nevada,2017,10-17,42.3,63
+Nevada,2018,0-9,55.0,52
+Nevada,2018,10-17,45.9,71
+Nevada,2019,0-9,55.4,66
+Nevada,2019,10-17,43.5,57
+Nevada,2020,0-9,55.3,63
+Nevada,2020,10-17,48.3,74
+Nevada,2021,0-9,57.6,23
+Nevada,2021,10-17,43.8,61
+Nevada,2022,0-9,50.8,58
+Nevada,2022,10-17,49.4,29
+Nevada,2023,0-9,51.3,37
+Nevada,2023,10-17,45.5,72
+New Hampshire,2016,0-9,54.8,77
+New Hampshire,2016,10-17,46.1,50
+New Hampshire,2017,0-9,48.4,29
+New Hampshire,2017,10-17,45.8,55
+New Hampshire,2018,0-9,56.1,21
+New Hampshire,2018,10-17,46.5,27
+New Hampshire,2019,0-9,55.6,71
+New Hampshire,2019,10-17,46.3,29
+New Hampshire,2020,0-9,53.9,68
+New Hampshire,2020,10-17,50.5,24
+New Hampshire,2021,0-9,56.4,45
+New Hampshire,2021,10-17,46.7,82
+New Hampshire,2022,0-9,56.1,58
+New Hampshire,2022,10-17,51.2,58
+New Hampshire,2023,0-9,64.5,75
+New Hampshire,2023,10-17,60.0,21
+New Jersey,2016,0-9,52.8,28
+New Jersey,2016,10-17,48.3,47
+New Jersey,2017,0-9,58.9,68
+New Jersey,2017,10-17,51.2,66
+New Jersey,2018,0-9,53.9,52
+New Jersey,2018,10-17,49.9,20
+New Jersey,2019,0-9,59.9,20
+New Jersey,2019,10-17,47.4,22
+New Jersey,2020,0-9,57.8,51
+New Jersey,2020,10-17,53.3,29
+New Jersey,2021,0-9,60.3,45
+New Jersey,2021,10-17,51.7,30
+New Jersey,2022,0-9,62.0,47
+New Jersey,2022,10-17,55.7,41
+New Jersey,2023,0-9,56.8,34
+New Jersey,2023,10-17,56.7,35
+New Mexico,2016,0-9,48.1,67
+New Mexico,2016,10-17,41.1,71
+New Mexico,2017,0-9,56.5,73
+New Mexico,2017,10-17,40.8,31
+New Mexico,2018,0-9,56.7,56
+New Mexico,2018,10-17,41.0,65
+New Mexico,2019,0-9,68.0,69
+New Mexico,2019,10-17,63.4,27
+New Mexico,2020,0-9,64.6,47
+New Mexico,2020,10-17,63.4,25
+New Mexico,2021,0-9,65.3,76
+New Mexico,2021,10-17,57.1,45
+New Mexico,2022,0-9,71.9,58
+New Mexico,2022,10-17,66.2,51
+New Mexico,2023,0-9,74.3,79
+New Mexico,2023,10-17,63.5,84
+New York,2016,0-9,71.2,78
+New York,2016,10-17,60.8,53
+New York,2017,0-9,66.9,70
+New York,2017,10-17,56.9,80
+New York,2018,0-9,71.1,68
+New York,2018,10-17,64.6,64
+New York,2019,0-9,74.5,20
+New York,2019,10-17,60.3,33
+New York,2020,0-9,72.3,65
+New York,2020,10-17,61.1,20
+New York,2021,0-9,67.0,19
+New York,2021,10-17,66.6,46
+New York,2022,0-9,75.9,69
+New York,2022,10-17,66.9,69
+New York,2023,0-9,70.1,79
+New York,2023,10-17,60.6,65
+North Carolina,2016,0-9,58.5,70
+North Carolina,2016,10-17,51.5,23
+North Carolina,2017,0-9,61.7,67
+North Carolina,2017,10-17,55.6,22
+North Carolina,2018,0-9,63.4,28
+North Carolina,2018,10-17,49.9,57
+North Carolina,2019,0-9,63.7,26
+North Carolina,2019,10-17,52.4,43
+North Carolina,2020,0-9,60.6,78
+North Carolina,2020,10-17,57.4,36
+North Carolina,2021,0-9,61.4,31
+North Carolina,2021,10-17,58.2,31
+North Carolina,2022,0-9,63.8,64
+North Carolina,2022,10-17,55.1,75
+North Carolina,2023,0-9,64.4,37
+North Carolina,2023,10-17,56.4,28
+North Dakota,2016,0-9,35.5,44
+North Dakota,2016,10-17,27.8,69
+North Dakota,2017,0-9,41.2,30
+North Dakota,2017,10-17,29.9,59
+North Dakota,2018,0-9,65.3,64
+North Dakota,2018,10-17,59.9,25
+North Dakota,2019,0-9,64.6,24
+North Dakota,2019,10-17,63.3,27
+North Dakota,2020,0-9,72.8,66
+North Dakota,2020,10-17,59.3,58
+North Dakota,2021,0-9,70.0,78
+North Dakota,2021,10-17,60.8,41
+North Dakota,2022,0-9,67.8,20
+North Dakota,2022,10-17,60.0,54
+North Dakota,2023,0-9,67.4,53
+North Dakota,2023,10-17,60.9,56
+Ohio,2016,0-9,41.3,71
+Ohio,2016,10-17,29.9,67
+Ohio,2017,0-9,49.8,65
+Ohio,2017,10-17,41.2,52
+Ohio,2018,0-9,58.3,29
+Ohio,2018,10-17,49.3,81
+Ohio,2019,0-9,56.5,80
+Ohio,2019,10-17,44.9,21
+Ohio,2020,0-9,58.6,29
+Ohio,2020,10-17,51.4,22
+Ohio,2021,0-9,58.8,63
+Ohio,2021,10-17,47.0,49
+Ohio,2022,0-9,56.9,23
+Ohio,2022,10-17,48.0,21
+Ohio,2023,0-9,61.7,34
+Ohio,2023,10-17,49.5,31
+Oklahoma,2016,0-9,39.3,43
+Oklahoma,2016,10-17,30.3,70
+Oklahoma,2017,0-9,38.9,44
+Oklahoma,2017,10-17,34.7,18
+Oklahoma,2018,0-9,39.7,58
+Oklahoma,2018,10-17,36.8,35
+Oklahoma,2019,0-9,40.3,40
+Oklahoma,2019,10-17,35.0,56
+Oklahoma,2020,0-9,48.5,81
+Oklahoma,2020,10-17,39.3,39
+Oklahoma,2021,0-9,48.1,42
+Oklahoma,2021,10-17,39.9,67
+Oklahoma,2022,0-9,70.5,50
+Oklahoma,2022,10-17,57.8,19
+Oklahoma,2023,0-9,65.1,33
+Oklahoma,2023,10-17,59.6,54
+Oregon,2016,0-9,52.0,66
+Oregon,2016,10-17,38.4,74
+Oregon,2017,0-9,46.2,63
+Oregon,2017,10-17,40.9,82
+Oregon,2018,0-9,52.4,74
+Oregon,2018,10-17,41.8,84
+Oregon,2019,0-9,48.3,22
+Oregon,2019,10-17,39.1,25
+Oregon,2020,0-9,53.6,75
+Oregon,2020,10-17,46.4,28
+Oregon,2021,0-9,55.4,50
+Oregon,2021,10-17,43.4,34
+Oregon,2022,0-9,54.7,43
+Oregon,2022,10-17,44.8,48
+Oregon,2023,0-9,53.9,46
+Oregon,2023,10-17,49.2,59
+Pennsylvania,2016,0-9,49.8,43
+Pennsylvania,2016,10-17,42.0,84
+Pennsylvania,2017,0-9,48.9,22
+Pennsylvania,2017,10-17,37.6,63
+Pennsylvania,2018,0-9,49.9,46
+Pennsylvania,2018,10-17,39.3,23
+Pennsylvania,2019,0-9,46.9,69
+Pennsylvania,2019,10-17,37.5,43
+Pennsylvania,2020,0-9,53.8,54
+Pennsylvania,2020,10-17,46.2,45
+Pennsylvania,2021,0-9,51.7,72
+Pennsylvania,2021,10-17,44.7,41
+Pennsylvania,2022,0-9,53.4,20
+Pennsylvania,2022,10-17,45.9,26
+Pennsylvania,2023,0-9,49.8,47
+Pennsylvania,2023,10-17,48.3,72
+Rhode Island,2016,0-9,38.2,64
+Rhode Island,2016,10-17,23.9,76
+Rhode Island,2017,0-9,40.3,44
+Rhode Island,2017,10-17,25.0,66
+Rhode Island,2018,0-9,37.3,51
+Rhode Island,2018,10-17,29.2,71
+Rhode Island,2019,0-9,38.3,26
+Rhode Island,2019,10-17,27.5,80
+Rhode Island,2020,0-9,39.7,22
+Rhode Island,2020,10-17,32.1,37
+Rhode Island,2021,0-9,42.8,20
+Rhode Island,2021,10-17,29.1,62
+Rhode Island,2022,0-9,40.8,82
+Rhode Island,2022,10-17,28.7,29
+Rhode Island,2023,0-9,40.4,20
+Rhode Island,2023,10-17,28.4,31
+South Carolina,2016,0-9,50.0,30
+South Carolina,2016,10-17,45.1,57
+South Carolina,2017,0-9,51.9,30
+South Carolina,2017,10-17,41.9,21
+South Carolina,2018,0-9,50.0,35
+South Carolina,2018,10-17,47.9,72
+South Carolina,2019,0-9,52.0,71
+South Carolina,2019,10-17,49.4,41
+South Carolina,2020,0-9,56.0,60
+South Carolina,2020,10-17,44.5,73
+South Carolina,2021,0-9,58.1,81
+South Carolina,2021,10-17,51.8,77
+South Carolina,2022,0-9,57.5,26
+South Carolina,2022,10-17,47.4,54
+South Carolina,2023,0-9,58.4,84
+South Carolina,2023,10-17,50.6,56
+South Dakota,2016,0-9,53.6,49
+South Dakota,2016,10-17,44.9,81
+South Dakota,2017,0-9,45.6,84
+South Dakota,2017,10-17,42.1,20
+South Dakota,2018,0-9,50.7,47
+South Dakota,2018,10-17,45.6,67
+South Dakota,2019,0-9,47.9,54
+South Dakota,2019,10-17,38.8,80
+South Dakota,2020,0-9,50.0,32
+South Dakota,2020,10-17,42.5,78
+South Dakota,2021,0-9,52.0,25
+South Dakota,2021,10-17,45.6,67
+South Dakota,2022,0-9,55.4,67
+South Dakota,2022,10-17,41.9,22
+South Dakota,2023,0-9,51.3,22
+South Dakota,2023,10-17,49.1,42
+Tennessee,2016,0-9,35.8,59
+Tennessee,2016,10-17,24.6,37
+Tennessee,2017,0-9,32.1,75
+Tennessee,2017,10-17,26.6,21
+Tennessee,2018,0-9,35.1,63
+Tennessee,2018,10-17,29.8,77
+Tennessee,2019,0-9,57.5,46
+Tennessee,2019,10-17,51.4,84
+Tennessee,2020,0-9,62.0,65
+Tennessee,2020,10-17,53.4,80
+Tennessee,2021,0-9,58.3,22
+Tennessee,2021,10-17,53.8,54
+Tennessee,2022,0-9,57.5,27
+Tennessee,2022,10-17,51.8,34
+Tennessee,2023,0-9,57.6,60
+Tennessee,2023,10-17,57.7,64
+Texas,2016,0-9,40.4,36
+Texas,2016,10-17,37.9,53
+Texas,2017,0-9,47.4,65
+Texas,2017,10-17,34.0,34
+Texas,2018,0-9,47.1,39
+Texas,2018,10-17,37.1,22
+Texas,2019,0-9,49.6,27
+Texas,2019,10-17,42.2,39
+Texas,2020,0-9,45.4,40
+Texas,2020,10-17,43.0,72
+Texas,2021,0-9,49.7,27
+Texas,2021,10-17,37.8,56
+Texas,2022,0-9,50.7,26
+Texas,2022,10-17,36.7,22
+Texas,2023,0-9,51.7,56
+Texas,2023,10-17,44.1,78
+Utah,2016,0-9,54.7,65
+Utah,2016,10-17,42.3,52
+Utah,2017,0-9,47.7,32
+Utah,2017,10-17,40.5,48
+Utah,2018,0-9,53.4,51
+Utah,2018,10-17,47.0,77
+Utah,2019,0-9,56.3,42
+Utah,2019,10-17,45.3,39
+Utah,2020,0-9,71.8,18
+Utah,2020,10-17,62.7,35
+Utah,2021,0-9,70.6,43
+Utah,2021,10-17,57.2,46
+Utah,2022,0-9,69.0,21
+Utah,2022,10-17,59.5,56
+Utah,2023,0-9,73.1,61
+Utah,2023,10-17,58.6,48
+Vermont,2016,0-9,56.7,22
+Vermont,2016,10-17,47.1,57
+Vermont,2017,0-9,58.2,58
+Vermont,2017,10-17,47.2,64
+Vermont,2018,0-9,57.6,27
+Vermont,2018,10-17,51.1,64
+Vermont,2019,0-9,54.5,36
+Vermont,2019,10-17,46.0,29
+Vermont,2020,0-9,61.9,40
+Vermont,2020,10-17,46.5,68
+Vermont,2021,0-9,57.7,79
+Vermont,2021,10-17,53.7,30
+Vermont,2022,0-9,57.6,73
+Vermont,2022,10-17,55.3,73
+Vermont,2023,0-9,59.1,29
+Vermont,2023,10-17,48.7,23
+Virginia,2016,0-9,38.7,23
+Virginia,2016,10-17,28.2,32
+Virginia,2017,0-9,36.3,50
+Virginia,2017,10-17,33.3,25
+Virginia,2018,0-9,41.6,65
+Virginia,2018,10-17,33.3,43
+Virginia,2019,0-9,41.4,84
+Virginia,2019,10-17,29.7,40
+Virginia,2020,0-9,45.1,35
+Virginia,2020,10-17,36.8,53
+Virginia,2021,0-9,50.2,48
+Virginia,2021,10-17,43.3,32
+Virginia,2022,0-9,47.6,21
+Virginia,2022,10-17,39.8,84
+Virginia,2023,0-9,46.9,50
+Virginia,2023,10-17,40.4,45
+Washington,2016,0-9,63.3,48
+Washington,2016,10-17,58.9,83
+Washington,2017,0-9,61.4,26
+Washington,2017,10-17,57.7,27
+Washington,2018,0-9,69.0,24
+Washington,2018,10-17,58.4,29
+Washington,2019,0-9,62.4,83
+Washington,2019,10-17,60.1,79
+Washington,2020,0-9,62.6,81
+Washington,2020,10-17,59.0,79
+Washington,2021,0-9,63.3,72
+Washington,2021,10-17,56.6,38
+Washington,2022,0-9,66.5,55
+Washington,2022,10-17,62.7,41
+Washington,2023,0-9,69.0,63
+Washington,2023,10-17,60.1,50
+West Virginia,2016,0-9,48.7,21
+West Virginia,2016,10-17,45.1,51
+West Virginia,2017,0-9,52.2,20
+West Virginia,2017,10-17,44.4,54
+West Virginia,2018,0-9,49.3,52
+West Virginia,2018,10-17,47.1,76
+West Virginia,2019,0-9,55.4,61
+West Virginia,2019,10-17,48.3,81
+West Virginia,2020,0-9,53.6,54
+West Virginia,2020,10-17,44.2,48
+West Virginia,2021,0-9,55.7,51
+West Virginia,2021,10-17,43.8,75
+West Virginia,2022,0-9,56.1,62
+West Virginia,2022,10-17,45.7,84
+West Virginia,2023,0-9,57.2,49
+West Virginia,2023,10-17,42.8,27
+Wisconsin,2016,0-9,65.7,56
+Wisconsin,2016,10-17,62.3,24
+Wisconsin,2017,0-9,69.0,53
+Wisconsin,2017,10-17,58.7,65
+Wisconsin,2018,0-9,65.4,19
+Wisconsin,2018,10-17,64.5,66
+Wisconsin,2019,0-9,66.1,75
+Wisconsin,2019,10-17,63.5,20
+Wisconsin,2020,0-9,71.6,66
+Wisconsin,2020,10-17,63.3,72
+Wisconsin,2021,0-9,69.0,83
+Wisconsin,2021,10-17,67.7,52
+Wisconsin,2022,0-9,68.4,44
+Wisconsin,2022,10-17,68.7,75
+Wisconsin,2023,0-9,68.7,79
+Wisconsin,2023,10-17,61.7,42
+Wyoming,2016,0-9,36.3,68
+Wyoming,2016,10-17,26.4,61
+Wyoming,2017,0-9,39.6,19
+Wyoming,2017,10-17,27.5,50
+Wyoming,2018,0-9,41.0,51
+Wyoming,2018,10-17,26.5,31
+Wyoming,2019,0-9,61.9,30
+Wyoming,2019,10-17,61.3,83
+Wyoming,2020,0-9,69.6,47
+Wyoming,2020,10-17,61.2,80
+Wyoming,2021,0-9,66.3,79
+Wyoming,2021,10-17,63.0,40
+Wyoming,2022,0-9,70.4,35
+Wyoming,2022,10-17,62.9,32
+Wyoming,2023,0-9,66.3,60
+Wyoming,2023,10-17,59.4,22
